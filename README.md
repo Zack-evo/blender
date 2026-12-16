@@ -57,8 +57,7 @@ ffmpeg -y -i blob_basket_shot.mp4 -vf "fps=20,scale=800:-1:flags=lanczos,split[s
   restricted arc).
 - **Shot**: the blob stands behind the three-point arc and flicks the ball
   into the hoop; the ball swishes on frame 60.
-- **HUD**: camera-parented score text, `5 8` → `8 8` at the swish (made
-  three-pointer adds 3 to the blob's score).
+- **HUD**: camera-parented score text, `5 8` → `6 8` at the swish.
 
 ### Files
 

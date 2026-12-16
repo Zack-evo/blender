@@ -4,8 +4,8 @@ A small collection of Blender scenes and render scripts.
 
 ## primer-blob-basket
 
-A Primer-style blue blob flicks a basketball into an old outdoor hoop on a
-thick court plate floating in the air.
+A Primer-style blue blob flicks a three-pointer into an old outdoor hoop on
+a thick half-court plate floating in the air.
 
 Inspired by [Primer Blobs](https://www.youtube.com/@PrimerBlobs) on YouTube.
 
@@ -51,10 +51,14 @@ ffmpeg -y -i blob_basket_shot.mp4 -vf "fps=20,scale=800:-1:flags=lanczos,split[s
   slab, wire net with a swish shape key), styled after
   [CGTrader "Old Basketball Hoop Low-poly PBR"](https://www.cgtrader.com/3d-models/sports/equipment/old-basketball-hoop-low-poly-pbr)
   by we3d1234.
-- **Court**: beveled wooden plate floating in the air with smaller wood
-  panels and painted markings (boundaries, center line/circle, key, free-throw
-  circle, three-point line, restricted arc).
-- **HUD**: camera-parented score text, `5 8` → `6 8` at the swish.
+- **Court**: beveled half-court wooden plate floating in the air with fine
+  lengthwise wood panels and painted markings (half-court boundary and
+  half-circle, key and lane marks, free-throw circle, three-point arc,
+  restricted arc).
+- **Shot**: the blob stands behind the three-point arc and flicks the ball
+  into the hoop; the ball swishes on frame 60.
+- **HUD**: camera-parented score text, `5 8` → `8 8` at the swish (made
+  three-pointer adds 3 to the blob's score).
 
 ### Files
 

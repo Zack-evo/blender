@@ -41,7 +41,7 @@ ffmpeg -y -i blob_basket_shot.mp4 -vf "fps=20,scale=800:-1:flags=lanczos,split[s
 ### Scene contents
 
 - **Blob**: metaball body converted to mesh, squash-and-stretch animation,
-  eyes and mouth raycast onto its right-facing side.
+  eyes raycast onto its right-facing side (no mouth, per the Primer reference).
 - **Basketball**: [Blendkit "Basketball" by Kin Chen](https://www.blendkit.com/asset-gallery-detail/bdda5c9d-c713-4bec-a046-29cd6427e23d/)
   (CC0), appended from `assets/blendkit_basketball.blend` and normalized to
   radius 0.32 m. With no arm modeled, the ball hovers beside the blob's waist

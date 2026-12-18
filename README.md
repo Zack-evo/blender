@@ -13,8 +13,11 @@ Inspired by [Primer Blobs](https://www.youtube.com/@PrimerBlobs) on YouTube.
 
 ### Demo
 
+- Walkthrough video: [Building a Blender shot with DeepSeek Flash V4.1 (1214) — from one prompt](https://www.youtube.com/watch?v=3_N9qYLEnBk)
 - GIF: `primer-blob-basket/blob_basket_shot.gif` (5 s, 800×450, 20 fps)
 - Video: `primer-blob-basket/blob_basket_shot.mp4` (5 s, 1280×720, 24 fps)
+
+[![Watch the walkthrough](https://img.youtube.com/vi/3_N9qYLEnBk/hqdefault.jpg)](https://www.youtube.com/watch?v=3_N9qYLEnBk)
 
 ### Render
 

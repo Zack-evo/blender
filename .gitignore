@@ -9,3 +9,6 @@ __pycache__/
 # Rendered stills and frame sequences (regenerate with basket_shot.py)
 primer-blob-basket/frames/
 primer-blob-basket/preview/
+
+# Explainer video sources and build artifacts (large media)
+primer-blob-basket/video/
